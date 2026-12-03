@@ -2499,8 +2499,8 @@ def main():
 
     p = sub.add_parser("verdict", help="GO/MAYBE/SKIP keyword verdict from measured opportunity + competition")
     p.add_argument("query", help="keyword to decide on")
-    p.add_argument("--opportunity", type=int, help="measured opportunity_score (0-100), e.g. from `keywords --json`")
-    p.add_argument("--competition", type=int, help="measured competition_score (0-100), e.g. from `compete --json`")
+    p.add_argument("--opportunity", type=float, help="measured opportunity_score (0-100), e.g. from `keywords --json`")
+    p.add_argument("--competition", type=float, help="measured competition_score (0-100), e.g. from `compete --json`")
     p.add_argument("--gl", default="US")
     p.add_argument("--hl", default="en")
     p.add_argument("--json", action="store_true")
